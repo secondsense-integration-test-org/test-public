@@ -9,8 +9,8 @@ from app.calc import add
 
 class QACTest(unittest.TestCase):
     def test_add_qa_c(self) -> None:
-        # Deliberately wrong expectation so CI fails (QA-C).
-        self.assertEqual(add(2, 2), 5)
+        # Fixed expectation (QA-C).
+        self.assertEqual(add(2, 2), 4)
 
 
 if __name__ == "__main__":
