@@ -1,1 +1,1 @@
-QA-A squash file v1
+QA-A squash file v2
